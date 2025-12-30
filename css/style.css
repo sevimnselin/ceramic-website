@@ -1,0 +1,154 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+
+* {
+    text-decoration: none !important;
+}
+
+#topBar,
+#topBar a {
+    color: #deebdb;
+}
+
+#topFooter a {
+    color: #75a548;
+}
+
+#topFooter {
+    background-color: #deebdb;
+    height: 250px;
+}
+
+.footer-column h6,
+img {
+    margin-top: 20px;
+}
+
+.box {
+    gap: 3px;
+}
+
+#mainBanner {
+    border: 5px solid #198754;
+    padding: 20px;
+    margin: 20px;
+}
+
+
+#aboutBanner {
+    background-image: url(../img/about-us-banner-aboutus.webp);
+}
+
+#mugsBanner {
+    background-image: url(../img/shop/mugs-banner-mugs-shop.webp);
+}
+
+#platesBanner {
+    background-image: url(../img/shop/plates-banner-plates-shop.webp);
+}
+
+#findStores {
+    background-image: url(../img/shop/find-shops-banner.webp);
+}
+
+#contactUsBanner {
+    background-image: url(../img/contact-us-banner.webp);
+}
+
+.banner {
+    padding: 180px 0px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: #fff;
+    text-align: center;
+
+}
+
+
+#aboutMe img {
+    border-radius: 50%;
+    max-width: 100%;
+    height: auto;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.team {
+    background-color: #deebdb;
+    border: 5px solid #cbe6c5;
+    padding: 20px;
+    margin: 20px;
+}
+
+.team-img {
+    width: 100%;
+    height: auto;
+    border: 2px solid #cbe6c5;
+    border-radius: 50px;
+    margin-bottom: 10px;
+}
+
+#termsAndConditions {
+    background-image: url(../img/terms-and-conditions-termsandconditions.webp);
+}
+
+.terms-section {
+    background-color: #deebdb;
+    padding: 20px;
+    border: 2px solid #cbe6c5;
+    margin: 20px 100px;
+}
+
+#classesBanner {
+    background-image: url(../img/classes-banner-classespage.webp);
+}
+
+#paintingClassSection img,
+#wheelClassSection img,
+#handshapedClassSection img {
+    border-radius: 50px;
+    max-width: 100%;
+    height: auto;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#mainComments img {
+    border-radius: 50%;
+}
+
+#specialOffers {
+    background-image: url(../img/special-offers-classes.webp);
+    background-position: center center;
+    background-size: cover;
+    color: #fff;
+
+}
+
+.offerbox {
+    background-image: url(../img/special-offers-classes.webp);
+}
+
+
+
+.contact-message {
+    color: #198754;
+    margin-top: 10px;
+}
+
+
+.store-img {
+    width: 300px;
+    height: auto;
+    cursor: pointer;
+    border: 5px solid #198754;
+    padding: 20px;
+    margin: 20px;
+}
+
+#galleryCarousel,
+.register-form {
+    border: 5px solid #deebdb;
+    padding: 20px;
+    margin: 20px;
+}

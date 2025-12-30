@@ -1,0 +1,71 @@
+Adres: Tübinger Str. 27, 70178 Stuttgart 
+Tel No: +491755555555
+
+
+ #topFooter a {
+    color: #75a548;
+
+  Home Page
+Title: Selin Ceramics | Handcrafted Ceramic Art
+Meta Description: Discover unique handcrafted ceramics at Selin Ceramics. Explore our range of beautiful pottery and join our ceramic classes to unleash your creativity.
+Shop
+Title: Selin Ceramics | Shop Handcrafted Mugs & Plates
+Meta Description: Shop our collection of handcrafted mugs and plates at Selin Ceramics. Find the perfect piece to complement your home or gift to a loved one.
+Mugs
+
+Title: Selin Ceramics | Unique Handcrafted Mugs
+Meta Description: Explore our selection of unique handcrafted mugs at Selin Ceramics. Perfect for enjoying your favorite beverages in style.
+Plates
+
+Title: Selin Ceramics | Beautiful Handcrafted Plates
+Meta Description: Browse our stunning handcrafted plates at Selin Ceramics. Ideal for serving and showcasing your culinary creations.
+Classes
+Title: Selin Ceramics | Ceramic Classes for All Skill Levels
+Meta Description: Join our ceramic classes at Selin Ceramics and learn the art of pottery. Perfect for beginners and experienced artisans alike.
+About Us
+Title: Selin Ceramics | About Us
+Meta Description: Learn about Selin Ceramics and our passion for creating beautiful handcrafted pottery. Discover our story and commitment to quality craftsmanship.
+Contact Us
+Title: Selin Ceramics | Contact Us
+Meta Description: Get in touch with Selin Ceramics for inquiries about our products and classes. We’re here to help you with any questions you may have.
+Terms & Conditions
+Title: Selin Ceramics | Terms & Conditions
+Meta Description: Read the terms and conditions for shopping and participating in classes at Selin Ceramics. Your agreement ensures a smooth experience.
+
+********************
+Carousel
+Use it on your homepage- add images 
+
+<div class="carousel-item">
+  <img src="..." alt="...">
+  <div class="carousel-caption d-none d-md-block">
+    <h5>...</h5>
+    <p>...</p>
+  </div>
+</div>
+
+3 slides max
+1- fall themed pottery class %20 percent off 
+2-new products launcehd this week limited edition
+3-new shop is avaible from january 2025 on 
+https://getbootstrap.com/docs/4.0/components/carousel/
+
+
+membership form 
+add it to narbar 
+https://getbootstrap.com/docs/4.1/components/forms/
+
+
+modal
+sold out for some products and to purcase write us an e mail
+
+PREPARE PRESENTATION THAT SHOWS YOUR WEBSITE
+
+
+
+
+
+
+
+
+
